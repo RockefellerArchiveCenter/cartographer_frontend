@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.5](https://github.com/RockefellerArchiveCenter/cartographer_frontend/compare/v2.0.4...v2.0.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Dependency Updates ([a220aa2](https://github.com/RockefellerArchiveCenter/cartographer_frontend/commit/a220aa2c2dd897606015942bb42c043dd2d944b2))
+* **deps:** Scheduled dependency updates ([1f37b87](https://github.com/RockefellerArchiveCenter/cartographer_frontend/commit/1f37b878684cdbd940b1ad0999887d214b8a528e))
+* **deps:** Scheduled dependency updates ([1f37b87](https://github.com/RockefellerArchiveCenter/cartographer_frontend/commit/1f37b878684cdbd940b1ad0999887d214b8a528e))
+* **deps:** Scheduled dependency updates ([a220aa2](https://github.com/RockefellerArchiveCenter/cartographer_frontend/commit/a220aa2c2dd897606015942bb42c043dd2d944b2))
+* **deps:** Scheduled dependency updates ([ae9b9cd](https://github.com/RockefellerArchiveCenter/cartographer_frontend/commit/ae9b9cd78a6fec56e5f8d7aea1f1c0f06eac7390))
+
 ## [2.0.4](https://github.com/RockefellerArchiveCenter/cartographer_frontend/compare/v2.0.3...v2.0.4) (2026-11-05)
 
 
